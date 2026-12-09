@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T05:56:16.540Z",
+  "updatedAt": "2026-12-09T03:03:25.596Z",
   "products": [
     {
       "id": "hd1-reut",
@@ -104,10 +104,19 @@
           "priceExTax": 330000,
           "jan": "4957180180083",
           "status": "現行"
+        },
+        {
+          "sku": "HDLH-OPA32",
+          "capacityTB": 32,
+          "priceIncTax": 517000,
+          "priceExTax": 470000,
+          "jan": "4957180196657",
+          "status": "現行",
+          "madeToOrder": true
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/bizhdd/hd1-reut/index.htm",
-      "lastCheckedAt": "2026-12-08T05:53:05.003Z"
+      "lastCheckedAt": "2026-12-09T03:00:16.768Z"
     },
     {
       "id": "hd4-utnc",
@@ -203,7 +212,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/bizhdd/hd4-utnc/index.htm",
-      "lastCheckedAt": "2026-12-08T05:53:10.353Z"
+      "lastCheckedAt": "2026-12-09T03:00:22.554Z"
     },
     {
       "id": "hd4-utn",
@@ -320,7 +329,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/bizhdd/hd4-utn/index.htm",
-      "lastCheckedAt": "2026-12-08T05:53:15.175Z"
+      "lastCheckedAt": "2026-12-09T03:00:27.623Z"
     },
     {
       "id": "hdw-utn",
@@ -455,7 +464,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/bizhdd/hdw-utn/",
-      "lastCheckedAt": "2026-12-08T05:53:20.360Z"
+      "lastCheckedAt": "2026-12-09T03:00:32.685Z"
     },
     {
       "id": "hdw-utnc",
@@ -581,7 +590,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/bizhdd/hdw-utnc/",
-      "lastCheckedAt": "2026-12-08T05:53:25.220Z"
+      "lastCheckedAt": "2026-12-09T03:00:37.447Z"
     },
     {
       "id": "hdw-utnb",
@@ -740,7 +749,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/bizhdd/hdw-utnb/",
-      "lastCheckedAt": "2026-12-08T05:53:30.432Z"
+      "lastCheckedAt": "2026-12-09T03:00:42.280Z"
     },
     {
       "id": "hdw-utu",
@@ -810,7 +819,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/bizhdd/hdw-utu/",
-      "lastCheckedAt": "2026-12-08T05:53:35.362Z"
+      "lastCheckedAt": "2026-12-09T03:00:47.253Z"
     },
     {
       "id": "hdja-utnc",
@@ -929,7 +938,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/bizhdd/hdja-utnc/",
-      "lastCheckedAt": "2026-12-08T05:53:40.517Z"
+      "lastCheckedAt": "2026-12-09T03:00:52.048Z"
     },
     {
       "id": "hdja-utnb",
@@ -1081,7 +1090,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/bizhdd/hdja-utnb/",
-      "lastCheckedAt": "2026-12-08T05:53:45.333Z"
+      "lastCheckedAt": "2026-12-09T03:00:57.252Z"
     },
     {
       "id": "hdja-utu",
@@ -1144,7 +1153,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/bizhdd/hdja-utu/",
-      "lastCheckedAt": "2026-12-08T05:53:50.280Z"
+      "lastCheckedAt": "2026-12-09T03:01:02.106Z"
     },
     {
       "id": "hdja-utnldc",
@@ -1267,7 +1276,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/bizhdd/hdja-utnldc/",
-      "lastCheckedAt": "2026-12-08T05:53:55.391Z"
+      "lastCheckedAt": "2026-12-09T03:01:07.254Z"
     },
     {
       "id": "hdja-utnldb",
@@ -1423,7 +1432,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/bizhdd/hdja-utnldb/",
-      "lastCheckedAt": "2026-12-08T05:54:00.853Z"
+      "lastCheckedAt": "2026-12-09T03:01:12.361Z"
     },
     {
       "id": "hdja-utn",
@@ -1483,7 +1492,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/bizhdd/hdja-utn/",
-      "lastCheckedAt": "2026-12-08T05:54:05.712Z"
+      "lastCheckedAt": "2026-12-09T03:01:17.189Z"
     },
     {
       "id": "hdja-utnld",
@@ -1535,7 +1544,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/bizhdd/hdja-utnld/",
-      "lastCheckedAt": "2026-12-08T05:54:10.655Z"
+      "lastCheckedAt": "2026-12-09T03:01:22.031Z"
     },
     {
       "id": "hdja-utr",
@@ -1618,7 +1627,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/hdd/hdja-utr/",
-      "lastCheckedAt": "2026-12-08T05:54:15.423Z"
+      "lastCheckedAt": "2026-12-09T03:01:26.793Z"
     },
     {
       "id": "hdd-utb",
@@ -1723,7 +1732,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utb/",
-      "lastCheckedAt": "2026-12-08T05:54:20.488Z"
+      "lastCheckedAt": "2026-12-09T03:01:31.746Z"
     },
     {
       "id": "hdw-utcs",
@@ -1797,7 +1806,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/hdd/hdw-utcs/index.htm",
-      "lastCheckedAt": "2026-12-08T05:54:25.421Z"
+      "lastCheckedAt": "2026-12-09T03:01:36.664Z"
     },
     {
       "id": "zhd4-utxr",
@@ -1879,7 +1888,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/hdd/zhd4-utxr/",
-      "lastCheckedAt": "2026-12-08T05:54:30.385Z"
+      "lastCheckedAt": "2026-12-09T03:01:41.863Z"
     },
     {
       "id": "hdw-utb",
@@ -2004,7 +2013,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/bizhdd/hdw-utb/index.htm",
-      "lastCheckedAt": "2026-12-08T05:54:35.614Z"
+      "lastCheckedAt": "2026-12-09T03:01:46.901Z"
     },
     {
       "id": "hdw-utc",
@@ -2084,7 +2093,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/bizhdd/hdw-utc/index.htm",
-      "lastCheckedAt": "2026-12-08T05:54:40.666Z"
+      "lastCheckedAt": "2026-12-09T03:01:51.894Z"
     },
     {
       "id": "zhd2-utx",
@@ -2175,7 +2184,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/hdd/zhd2-utx/",
-      "lastCheckedAt": "2026-12-08T05:54:45.728Z"
+      "lastCheckedAt": "2026-12-09T03:01:56.835Z"
     },
     {
       "id": "hds2-utxs",
@@ -2226,7 +2235,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/hdd/hds2-utxs/",
-      "lastCheckedAt": "2026-12-08T05:54:50.792Z"
+      "lastCheckedAt": "2026-12-09T03:02:01.696Z"
     },
     {
       "id": "hdja-utrwhq",
@@ -2270,7 +2279,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/hdd/hdja-utrwhq/",
-      "lastCheckedAt": "2026-12-08T05:55:05.759Z"
+      "lastCheckedAt": "2026-12-09T03:02:16.183Z"
     },
     {
       "id": "hdja-utwld",
@@ -2358,7 +2367,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/hdd/hdja-utwld/",
-      "lastCheckedAt": "2026-12-08T05:55:10.752Z"
+      "lastCheckedAt": "2026-12-09T03:02:21.173Z"
     },
     {
       "id": "hdd-ut",
@@ -2481,7 +2490,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-ut/",
-      "lastCheckedAt": "2026-12-08T05:55:15.804Z"
+      "lastCheckedAt": "2026-12-09T03:02:26.169Z"
     },
     {
       "id": "hdcz-utc",
@@ -2603,7 +2612,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/hdd/hdcz-utc/",
-      "lastCheckedAt": "2026-12-08T05:55:21.004Z"
+      "lastCheckedAt": "2026-12-09T03:02:31.192Z"
     },
     {
       "id": "zhd-utx",
@@ -2681,7 +2690,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/hdd/zhd-utx/",
-      "lastCheckedAt": "2026-12-08T05:55:25.959Z"
+      "lastCheckedAt": "2026-12-09T03:02:36.114Z"
     },
     {
       "id": "hdcz-ut",
@@ -2793,7 +2802,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/hdd/hdcz-ut/",
-      "lastCheckedAt": "2026-12-08T05:55:31.040Z"
+      "lastCheckedAt": "2026-12-09T03:02:40.968Z"
     },
     {
       "id": "hdcl-ute",
@@ -2915,7 +2924,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/hdd/hdcl-ute/",
-      "lastCheckedAt": "2026-12-08T05:55:41.238Z"
+      "lastCheckedAt": "2026-12-09T03:02:50.853Z"
     },
     {
       "id": "rhd-ux",
@@ -2973,7 +2982,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/hdd/rhd-ux/",
-      "lastCheckedAt": "2026-12-08T05:55:46.269Z"
+      "lastCheckedAt": "2026-12-09T03:02:55.886Z"
     },
     {
       "id": "hdja-sutr",
@@ -3027,7 +3036,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/hdd/hdja-sutr/index.htm",
-      "lastCheckedAt": "2026-12-08T05:56:11.318Z"
+      "lastCheckedAt": "2026-12-09T03:03:20.599Z"
     },
     {
       "id": "hdw-ut",
@@ -3150,7 +3159,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/hdd/hdw-ut/index.htm",
-      "lastCheckedAt": "2026-12-08T05:56:16.540Z"
+      "lastCheckedAt": "2026-12-09T03:03:25.596Z"
     }
   ]
 }
