@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T13:36:03.748Z",
+  "updatedAt": "2026-12-16T08:17:33.106Z",
   "products": [
     {
       "id": "hd1-reut",
@@ -116,7 +116,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/bizhdd/hd1-reut/index.htm",
-      "lastCheckedAt": "2026-12-15T13:32:53.984Z"
+      "lastCheckedAt": "2026-12-16T08:14:30.347Z"
     },
     {
       "id": "hd4-utnc",
@@ -212,7 +212,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/bizhdd/hd4-utnc/index.htm",
-      "lastCheckedAt": "2026-12-15T13:33:00.090Z"
+      "lastCheckedAt": "2026-12-16T08:14:35.306Z"
     },
     {
       "id": "hd4-utn",
@@ -329,7 +329,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/bizhdd/hd4-utn/index.htm",
-      "lastCheckedAt": "2026-12-15T13:33:04.890Z"
+      "lastCheckedAt": "2026-12-16T08:14:40.223Z"
     },
     {
       "id": "hdw-utn",
@@ -464,7 +464,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/bizhdd/hdw-utn/",
-      "lastCheckedAt": "2026-12-15T13:33:09.942Z"
+      "lastCheckedAt": "2026-12-16T08:14:44.908Z"
     },
     {
       "id": "hdw-utnc",
@@ -590,7 +590,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/bizhdd/hdw-utnc/",
-      "lastCheckedAt": "2026-12-15T13:33:15.021Z"
+      "lastCheckedAt": "2026-12-16T08:14:49.886Z"
     },
     {
       "id": "hdw-utnb",
@@ -749,7 +749,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/bizhdd/hdw-utnb/",
-      "lastCheckedAt": "2026-12-15T13:33:20.225Z"
+      "lastCheckedAt": "2026-12-16T08:14:54.824Z"
     },
     {
       "id": "hdw-utu",
@@ -819,7 +819,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/bizhdd/hdw-utu/",
-      "lastCheckedAt": "2026-12-15T13:33:25.207Z"
+      "lastCheckedAt": "2026-12-16T08:14:59.550Z"
     },
     {
       "id": "hdja-utnc",
@@ -938,7 +938,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/bizhdd/hdja-utnc/",
-      "lastCheckedAt": "2026-12-15T13:33:30.094Z"
+      "lastCheckedAt": "2026-12-16T08:15:04.471Z"
     },
     {
       "id": "hdja-utnb",
@@ -1090,7 +1090,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/bizhdd/hdja-utnb/",
-      "lastCheckedAt": "2026-12-15T13:33:34.948Z"
+      "lastCheckedAt": "2026-12-16T08:15:09.209Z"
     },
     {
       "id": "hdja-utu",
@@ -1153,7 +1153,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/bizhdd/hdja-utu/",
-      "lastCheckedAt": "2026-12-15T13:33:39.836Z"
+      "lastCheckedAt": "2026-12-16T08:15:13.789Z"
     },
     {
       "id": "hdja-utnldc",
@@ -1276,7 +1276,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/bizhdd/hdja-utnldc/",
-      "lastCheckedAt": "2026-12-15T13:33:44.943Z"
+      "lastCheckedAt": "2026-12-16T08:15:18.380Z"
     },
     {
       "id": "hdja-utnldb",
@@ -1432,7 +1432,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/bizhdd/hdja-utnldb/",
-      "lastCheckedAt": "2026-12-15T13:33:50.138Z"
+      "lastCheckedAt": "2026-12-16T08:15:23.427Z"
     },
     {
       "id": "hdja-utn",
@@ -1492,7 +1492,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/bizhdd/hdja-utn/",
-      "lastCheckedAt": "2026-12-15T13:33:54.908Z"
+      "lastCheckedAt": "2026-12-16T08:15:28.158Z"
     },
     {
       "id": "hdja-utnld",
@@ -1544,7 +1544,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/bizhdd/hdja-utnld/",
-      "lastCheckedAt": "2026-12-15T13:33:59.757Z"
+      "lastCheckedAt": "2026-12-16T08:15:32.800Z"
     },
     {
       "id": "hdja-utr",
@@ -1627,7 +1627,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/hdd/hdja-utr/",
-      "lastCheckedAt": "2026-12-15T13:34:04.808Z"
+      "lastCheckedAt": "2026-12-16T08:15:37.542Z"
     },
     {
       "id": "hdd-utb",
@@ -1659,8 +1659,7 @@
           "priceIncTax": 23100,
           "priceExTax": 21000,
           "jan": "4957180171982",
-          "status": "現行",
-          "stockLimited": true,
+          "status": "生産終了",
           "successorSku": "HDD-UT1KC",
           "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utc/"
         },
@@ -1670,8 +1669,7 @@
           "priceIncTax": 25520,
           "priceExTax": 23200,
           "jan": "4957180172002",
-          "status": "現行",
-          "stockLimited": true,
+          "status": "生産終了",
           "successorSku": "HDD-UT2KC",
           "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utc/"
         },
@@ -1681,8 +1679,7 @@
           "priceIncTax": 25520,
           "priceExTax": 23200,
           "jan": "4957180172019",
-          "status": "現行",
-          "stockLimited": true,
+          "status": "生産終了",
           "successorSku": "HDD-UT2WC",
           "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utc/"
         },
@@ -1692,8 +1689,7 @@
           "priceIncTax": 32890,
           "priceExTax": 29900,
           "jan": "4957180172026",
-          "status": "現行",
-          "stockLimited": true,
+          "status": "生産終了",
           "successorSku": "HDD-UT4KC",
           "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utc/"
         },
@@ -1703,8 +1699,7 @@
           "priceIncTax": 32890,
           "priceExTax": 29900,
           "jan": "4957180172033",
-          "status": "現行",
-          "stockLimited": true,
+          "status": "生産終了",
           "successorSku": "HDD-UT4WC",
           "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utc/"
         },
@@ -1714,8 +1709,7 @@
           "priceIncTax": 42790,
           "priceExTax": 38900,
           "jan": "4957180172040",
-          "status": "現行",
-          "stockLimited": true,
+          "status": "生産終了",
           "successorSku": "HDD-UT6KC",
           "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utc/"
         },
@@ -1725,14 +1719,13 @@
           "priceIncTax": 55110,
           "priceExTax": 50100,
           "jan": "4957180172057",
-          "status": "現行",
-          "stockLimited": true,
+          "status": "生産終了",
           "successorSku": "HDD-UT8KC",
           "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utc/"
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utb/",
-      "lastCheckedAt": "2026-12-15T13:34:09.767Z"
+      "lastCheckedAt": "2026-12-16T08:15:42.155Z"
     },
     {
       "id": "hdw-utcs",
@@ -1775,8 +1768,7 @@
           "priceIncTax": 52580,
           "priceExTax": 47800,
           "jan": "4957180164731",
-          "status": "現行",
-          "stockLimited": true,
+          "status": "生産終了",
           "successorSku": "HDW-UTCS8",
           "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdw-utcs/"
         },
@@ -1806,7 +1798,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/hdd/hdw-utcs/index.htm",
-      "lastCheckedAt": "2026-12-15T13:34:14.628Z"
+      "lastCheckedAt": "2026-12-16T08:15:46.988Z"
     },
     {
       "id": "zhd4-utxr",
@@ -1888,7 +1880,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/hdd/zhd4-utxr/",
-      "lastCheckedAt": "2026-12-15T13:34:19.632Z"
+      "lastCheckedAt": "2026-12-16T08:15:51.755Z"
     },
     {
       "id": "hdw-utb",
@@ -2013,7 +2005,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/bizhdd/hdw-utb/index.htm",
-      "lastCheckedAt": "2026-12-15T13:34:24.791Z"
+      "lastCheckedAt": "2026-12-16T08:15:56.604Z"
     },
     {
       "id": "hdw-utc",
@@ -2058,7 +2050,7 @@
           "priceExTax": 44500,
           "jan": "4957180161518",
           "status": "生産終了",
-          "successorSku": "HDW-UTCS4",
+          "successorSku": "HDW-UTCS8",
           "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdw-utcs/"
         },
         {
@@ -2093,7 +2085,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/bizhdd/hdw-utc/index.htm",
-      "lastCheckedAt": "2026-12-15T13:34:29.672Z"
+      "lastCheckedAt": "2026-12-16T08:16:01.602Z"
     },
     {
       "id": "zhd2-utx",
@@ -2184,7 +2176,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/hdd/zhd2-utx/",
-      "lastCheckedAt": "2026-12-15T13:34:34.786Z"
+      "lastCheckedAt": "2026-12-16T08:16:06.521Z"
     },
     {
       "id": "hds2-utxs",
@@ -2235,7 +2227,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/hdd/hds2-utxs/",
-      "lastCheckedAt": "2026-12-15T13:34:39.672Z"
+      "lastCheckedAt": "2026-12-16T08:16:11.389Z"
     },
     {
       "id": "hdja-utrwhq",
@@ -2279,7 +2271,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/hdd/hdja-utrwhq/",
-      "lastCheckedAt": "2026-12-15T13:34:54.445Z"
+      "lastCheckedAt": "2026-12-16T08:16:26.210Z"
     },
     {
       "id": "hdja-utwld",
@@ -2367,7 +2359,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/hdd/hdja-utwld/",
-      "lastCheckedAt": "2026-12-15T13:34:59.429Z"
+      "lastCheckedAt": "2026-12-16T08:16:31.064Z"
     },
     {
       "id": "hdd-ut",
@@ -2401,8 +2393,8 @@
           "priceExTax": 10900,
           "jan": "4957180151069",
           "status": "生産終了",
-          "successorSku": "HDD-UT1KB",
-          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utb/"
+          "successorSku": "HDD-UT1KC",
+          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utc/"
         },
         {
           "sku": "HDD-UT1W",
@@ -2419,8 +2411,8 @@
           "priceExTax": 12000,
           "jan": "4957180151076",
           "status": "生産終了",
-          "successorSku": "HDD-UT2KB",
-          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utb/"
+          "successorSku": "HDD-UT2KC",
+          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utc/"
         },
         {
           "sku": "HDD-UT2W",
@@ -2429,8 +2421,8 @@
           "priceExTax": 12000,
           "jan": "4957180151137",
           "status": "生産終了",
-          "successorSku": "HDD-UT2WB",
-          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utb/"
+          "successorSku": "HDD-UT2WC",
+          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utc/"
         },
         {
           "sku": "HDD-UT3K",
@@ -2455,8 +2447,8 @@
           "priceExTax": 15400,
           "jan": "4957180151090",
           "status": "生産終了",
-          "successorSku": "HDD-UT4KB",
-          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utb/"
+          "successorSku": "HDD-UT4KC",
+          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utc/"
         },
         {
           "sku": "HDD-UT4W",
@@ -2465,8 +2457,8 @@
           "priceExTax": 15400,
           "jan": "4957180151151",
           "status": "生産終了",
-          "successorSku": "HDD-UT4WB",
-          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utb/"
+          "successorSku": "HDD-UT4WC",
+          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utc/"
         },
         {
           "sku": "HDD-UT6K",
@@ -2475,8 +2467,8 @@
           "priceExTax": 22100,
           "jan": "4957180151106",
           "status": "生産終了",
-          "successorSku": "HDD-UT6KB",
-          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utb/"
+          "successorSku": "HDD-UT6KC",
+          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utc/"
         },
         {
           "sku": "HDD-UT8K",
@@ -2485,12 +2477,12 @@
           "priceExTax": 31000,
           "jan": "4957180151113",
           "status": "生産終了",
-          "successorSku": "HDD-UT8KB",
-          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utb/"
+          "successorSku": "HDD-UT8KC",
+          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utc/"
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-ut/",
-      "lastCheckedAt": "2026-12-15T13:35:04.277Z"
+      "lastCheckedAt": "2026-12-16T08:16:35.804Z"
     },
     {
       "id": "hdcz-utc",
@@ -2531,8 +2523,8 @@
           "priceExTax": 10900,
           "jan": "4957180137353",
           "status": "生産終了",
-          "successorSku": "HDD-UT1KB",
-          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utb/"
+          "successorSku": "HDD-UT1KC",
+          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utc/"
         },
         {
           "sku": "HDCZ-UT2WC",
@@ -2541,8 +2533,8 @@
           "priceExTax": 12000,
           "jan": "4957180137421",
           "status": "生産終了",
-          "successorSku": "HDD-UT2WB",
-          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utb/"
+          "successorSku": "HDD-UT2WC",
+          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utc/"
         },
         {
           "sku": "HDCZ-UT2KC",
@@ -2551,8 +2543,8 @@
           "priceExTax": 12000,
           "jan": "4957180137360",
           "status": "生産終了",
-          "successorSku": "HDD-UT2KB",
-          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utb/"
+          "successorSku": "HDD-UT2KC",
+          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utc/"
         },
         {
           "sku": "HDCZ-UT3WC",
@@ -2577,8 +2569,8 @@
           "priceExTax": 15400,
           "jan": "4957180137445",
           "status": "生産終了",
-          "successorSku": "HDD-UT4WB",
-          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utb/"
+          "successorSku": "HDD-UT4WC",
+          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utc/"
         },
         {
           "sku": "HDCZ-UT4KC",
@@ -2587,8 +2579,8 @@
           "priceExTax": 15400,
           "jan": "4957180137384",
           "status": "生産終了",
-          "successorSku": "HDD-UT4KB",
-          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utb/"
+          "successorSku": "HDD-UT4KC",
+          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utc/"
         },
         {
           "sku": "HDCZ-UT6KC",
@@ -2597,8 +2589,8 @@
           "priceExTax": 23200,
           "jan": "4957180137391",
           "status": "生産終了",
-          "successorSku": "HDD-UT6KB",
-          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utb/"
+          "successorSku": "HDD-UT6KC",
+          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utc/"
         },
         {
           "sku": "HDCZ-UT8KC",
@@ -2607,12 +2599,12 @@
           "priceExTax": 25500,
           "jan": "4957180137407",
           "status": "生産終了",
-          "successorSku": "HDD-UT8KB",
-          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utb/"
+          "successorSku": "HDD-UT8KC",
+          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utc/"
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/hdd/hdcz-utc/",
-      "lastCheckedAt": "2026-12-15T13:35:09.347Z"
+      "lastCheckedAt": "2026-12-16T08:16:40.878Z"
     },
     {
       "id": "zhd-utx",
@@ -2690,7 +2682,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/hdd/zhd-utx/",
-      "lastCheckedAt": "2026-12-15T13:35:14.302Z"
+      "lastCheckedAt": "2026-12-16T08:16:45.576Z"
     },
     {
       "id": "hdcz-ut",
@@ -2731,8 +2723,8 @@
           "priceExTax": 12200,
           "jan": "4957180133799",
           "status": "生産終了",
-          "successorSku": "HDD-UT1KB",
-          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utb/"
+          "successorSku": "HDD-UT1KC",
+          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utc/"
         },
         {
           "sku": "HDCZ-UT2WB",
@@ -2741,8 +2733,8 @@
           "priceExTax": 13900,
           "jan": "4957180133850",
           "status": "生産終了",
-          "successorSku": "HDD-UT2WB",
-          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utb/"
+          "successorSku": "HDD-UT2WC",
+          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utc/"
         },
         {
           "sku": "HDCZ-UT2KB",
@@ -2751,8 +2743,8 @@
           "priceExTax": 13900,
           "jan": "4957180133805",
           "status": "生産終了",
-          "successorSku": "HDD-UT2KB",
-          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utb/"
+          "successorSku": "HDD-UT2KC",
+          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utc/"
         },
         {
           "sku": "HDCZ-UT3WB",
@@ -2777,8 +2769,8 @@
           "priceExTax": 21700,
           "jan": "4957180133874",
           "status": "生産終了",
-          "successorSku": "HDD-UT4WB",
-          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utb/"
+          "successorSku": "HDD-UT4WC",
+          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utc/"
         },
         {
           "sku": "HDCZ-UT4KB",
@@ -2787,8 +2779,8 @@
           "priceExTax": 21700,
           "jan": "4957180133829",
           "status": "生産終了",
-          "successorSku": "HDD-UT4KB",
-          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utb/"
+          "successorSku": "HDD-UT4KC",
+          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utc/"
         },
         {
           "sku": "HDCZ-UT6KB",
@@ -2797,12 +2789,12 @@
           "priceExTax": 44700,
           "jan": "4957180133836",
           "status": "生産終了",
-          "successorSku": "HDD-UT6KB",
-          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utb/"
+          "successorSku": "HDD-UT6KC",
+          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utc/"
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/hdd/hdcz-ut/",
-      "lastCheckedAt": "2026-12-15T13:35:19.359Z"
+      "lastCheckedAt": "2026-12-16T08:16:50.407Z"
     },
     {
       "id": "hdcl-ute",
@@ -2843,8 +2835,8 @@
           "priceExTax": 10900,
           "jan": "4957180122007",
           "status": "生産終了",
-          "successorSku": "HDD-UT1KB",
-          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utb/"
+          "successorSku": "HDD-UT1KC",
+          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utc/"
         },
         {
           "sku": "HDCL-UTE2W",
@@ -2853,8 +2845,8 @@
           "priceExTax": 12000,
           "jan": "4957180122076",
           "status": "生産終了",
-          "successorSku": "HDD-UT2WB",
-          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utb/"
+          "successorSku": "HDD-UT2WC",
+          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utc/"
         },
         {
           "sku": "HDCL-UTE2K",
@@ -2863,8 +2855,8 @@
           "priceExTax": 12000,
           "jan": "4957180122014",
           "status": "生産終了",
-          "successorSku": "HDD-UT2KB",
-          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utb/"
+          "successorSku": "HDD-UT2KC",
+          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utc/"
         },
         {
           "sku": "HDCL-UTE3W",
@@ -2889,8 +2881,8 @@
           "priceExTax": 22100,
           "jan": "4957180122090",
           "status": "生産終了",
-          "successorSku": "HDD-UT4WB",
-          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utb/"
+          "successorSku": "HDD-UT4WC",
+          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utc/"
         },
         {
           "sku": "HDCL-UTE4K",
@@ -2899,8 +2891,8 @@
           "priceExTax": 22100,
           "jan": "4957180122038",
           "status": "生産終了",
-          "successorSku": "HDD-UT4KB",
-          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utb/"
+          "successorSku": "HDD-UT4KC",
+          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utc/"
         },
         {
           "sku": "HDCL-UTE5K",
@@ -2909,8 +2901,8 @@
           "priceExTax": 42200,
           "jan": "4957180122045",
           "status": "生産終了",
-          "successorSku": "HDD-UT6KB",
-          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utb/"
+          "successorSku": "HDD-UT6KC",
+          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utc/"
         },
         {
           "sku": "HDCL-UTE6K",
@@ -2919,12 +2911,12 @@
           "priceExTax": 52300,
           "jan": "4957180122052",
           "status": "生産終了",
-          "successorSku": "HDD-UT6KB",
-          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utb/"
+          "successorSku": "HDD-UT6KC",
+          "successorUrl": "https://www.iodata.jp/product/hdd/hdd/hdd-utc/"
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/hdd/hdcl-ute/",
-      "lastCheckedAt": "2026-12-15T13:35:29.273Z"
+      "lastCheckedAt": "2026-12-16T08:17:00.095Z"
     },
     {
       "id": "rhd-ux",
@@ -2982,7 +2974,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/hdd/rhd-ux/",
-      "lastCheckedAt": "2026-12-15T13:35:34.243Z"
+      "lastCheckedAt": "2026-12-16T08:17:04.837Z"
     },
     {
       "id": "hdja-sutr",
@@ -3036,7 +3028,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/hdd/hdja-sutr/index.htm",
-      "lastCheckedAt": "2026-12-15T13:35:58.939Z"
+      "lastCheckedAt": "2026-12-16T08:17:28.322Z"
     },
     {
       "id": "hdw-ut",
@@ -3159,7 +3151,7 @@
         }
       ],
       "sourceUrl": "https://www.iodata.jp/product/hdd/hdd/hdw-ut/index.htm",
-      "lastCheckedAt": "2026-12-15T13:36:03.748Z"
+      "lastCheckedAt": "2026-12-16T08:17:33.106Z"
     }
   ]
 }
